@@ -1,3 +1,9 @@
+> As of the October 13th Steam client update, regular screensaver/sleep inhibition works through the
+`org.freedesktop.ScreenSaver` interface, which is a great step forward. However, many programs are dropping support for the ScreenSaver path in favor of the newer `org.freedesktop.portal.Inhibit` interface, which is not currently implemented in the steam client.
+https://github.com/ValveSoftware/SteamOS/issues/3139
+>
+> Because of this, I am archiving this repository
+
 # Bazzite Deck Sleep Inhibitor
 
 Allows programs running in Bazzite/SteamOS Game Mode to prevent system sleep. The project implements a minimal ScreenSaver interface to support the standard DBus sleep inhibition path used by most programs. This is useful especially for HTPC (console) usage, to prevent the system from sleeping while watching content.
